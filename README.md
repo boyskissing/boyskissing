@@ -1,7 +1,5 @@
-check out my friends [/teamsix](https://rentry.co/teamsix)  [/konoha6](https://rentry.co/konoha6) mwauh love u guys
+<3 <3 [/teamsix](https://rentry.co/teamsix) <3 <3  [/konoha6](https://rentry.co/konoha6) <3 <3 
 
 
-  COLOR MY [TREE](https://colormytree.me/2026/01JEA94EG34BMDWCACKP69GFGP) + BMF, i am SO DOWN FOR MAKING FRIENDS!
-
-
-<img width="425" height="476" alt="Screenshot 2026-11-24 7 33 56 PM" src="https://github.com/user-attachments/assets/32fb808e-e3f6-448c-afc6-fad0ce5e8c73" />
+<img width="808" height="644" alt="oaffwwgwgag" src="https://github.com/user-attachments/assets/5c2c8071-9a5f-4e9f-aeb5-55d5b708e7d5" />
+ac _memikiis
