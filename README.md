@@ -1,6 +1,6 @@
 
  <p align="center">
-art by <a href="https://github.com/mcgumi">megumi</a> (  ≧ᗜ≦) tytyty SO CUTIE!
+art by <a href="https://github.com/mcgumi">megumi</a> (  ≧ᗜ≦) 
 <p align="center">
   <img width="500" height="400" src="https://file.garden/aY_SRHVwriDZAcU8/tiptope.webp">
   <p align="center">
